@@ -149,7 +149,7 @@ section h3 { font-weight: 800; font-size: 26px; margin: 0 0 12px; }
 
 section p { margin: 0 0 14px; max-width: 70ch; text-align: justify; }
 section ul { padding-left: 20px; margin: 0; }
-section li { margin-bottom: 8px; }
+section li { margin-bottom: 8px; text-align: justify; }
 section li::marker { color: var(--rouge); }
 section li p { margin: 0; }
 
