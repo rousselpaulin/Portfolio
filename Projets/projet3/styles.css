@@ -147,7 +147,7 @@ section:not(#home) {
 section h2 { font-weight: 700; font-size: clamp(22px, 3vw, 28px); margin: 0 0 26px; line-height: 1.2; }
 section h3 { font-weight: 800; font-size: 26px; margin: 0 0 12px; }
 
-section p { margin: 0 0 14px; max-width: 70ch; }
+section p { margin: 0 0 14px; max-width: 70ch; text-align: justify; }
 section ul { padding-left: 20px; margin: 0; }
 section li { margin-bottom: 8px; }
 section li::marker { color: var(--rouge); }
